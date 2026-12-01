@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.268d27d6.css",
-    "main.js": "/static/js/main.68296b4c.js",
+    "main.css": "/static/css/main.63688d98.css",
+    "main.js": "/static/js/main.d6cb0f94.js",
     "static/media/FoodStore.png": "/static/media/FoodStore.b49840d38ba3abdd55db.png",
     "static/media/Portfolio.png": "/static/media/Portfolio.e84fbeaca626f539de5f.png",
     "static/media/time-tracker-app.png": "/static/media/time-tracker-app.fde933b0256f1c298d7f.png",
@@ -10,11 +10,11 @@
     "static/media/udemy.png": "/static/media/udemy.6d8838d412136566063c.png",
     "static/media/aws-cloud-practitioner.pdf": "/static/media/aws-cloud-practitioner.72fb824506c042cb666b.pdf",
     "index.html": "/index.html",
-    "main.268d27d6.css.map": "/static/css/main.268d27d6.css.map",
-    "main.68296b4c.js.map": "/static/js/main.68296b4c.js.map"
+    "main.63688d98.css.map": "/static/css/main.63688d98.css.map",
+    "main.d6cb0f94.js.map": "/static/js/main.d6cb0f94.js.map"
   },
   "entrypoints": [
-    "static/css/main.268d27d6.css",
-    "static/js/main.68296b4c.js"
+    "static/css/main.63688d98.css",
+    "static/js/main.d6cb0f94.js"
   ]
 }
