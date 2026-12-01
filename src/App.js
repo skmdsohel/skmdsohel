@@ -1,8 +1,10 @@
 import React from "react";
 import Home from "./components/home/index";
+import { useRecordVisitor } from "./hooks/useRecordVisitor";
 
 function App() {
-  return <Home />
+  useRecordVisitor();
+  return <Home />;
 }
 
 export default App
