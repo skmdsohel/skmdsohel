@@ -70,11 +70,22 @@ function ExperienceTimelineItem({ experience, index }) {
             hidden: {},
           }}
         >
-          {experience.highlights.map((item) => (
-            <motion.li key={item.slice(0, 52)} variants={line}>
-              {item}
-            </motion.li>
-          ))}
+          {experience.highlights.map((item) => {
+            const title = typeof item === "string" ? null : item.title;
+            const text = typeof item === "string" ? item : item.text;
+            return (
+              <motion.li key={title || text.slice(0, 52)} variants={line}>
+                {title ? (
+                  <>
+                    <span className="timeline-highlight-label">{title}:</span>{" "}
+                    <span className="timeline-highlight-text">{text}</span>
+                  </>
+                ) : (
+                  text
+                )}
+              </motion.li>
+            );
+          })}
         </motion.ul>
       ) : (
         <motion.p className="timeline-skills" variants={block}>

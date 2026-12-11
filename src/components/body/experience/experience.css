@@ -134,8 +134,21 @@
   margin-bottom: 0.55rem;
 }
 
+.timeline-highlights li:last-child {
+  margin-bottom: 0;
+}
+
 .timeline-highlights li::marker {
   color: var(--accent);
+}
+
+.timeline-highlight-label {
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.timeline-highlight-text {
+  color: var(--text-secondary);
 }
 
 .timeline-tags {
